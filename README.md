@@ -130,7 +130,8 @@ The script also prints descriptive statistics for Treatments and ICU admissions 
 
 ### Galaxy schema diagram
 
-![Healthcare Galaxy Schema](Healthcare_Galaxy_Schema.png)
+![Healthcare Galaxy Schema]
+![Healthcare Galaxy Schema](IMG_4756.png)
 
 **What it shows:** the same model drawn as a galaxy (fact constellation): orange = facts, green = dimensions, purple = bridges, grey = measures. `1` marks the one side, `*` the many side, triangles show filter direction and a dashed line marks an inactive relationship.
 
