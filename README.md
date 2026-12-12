@@ -1,4 +1,4 @@
-# 🏥 Healthcare Analytics for Patient Outcomes & Hospital Performance
+#  Healthcare Analytics for Patient Outcomes & Hospital Performance
 
 [![Python](https://img.shields.io/badge/Python-pandas-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](#)
